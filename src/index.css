@@ -1,0 +1,79 @@
+.custom-navbar {
+  background-color: #ffffff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+.navbar-nav .nav-link {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #333;
+}
+.navbar-nav .nav-link.active {
+  color: rgb(54, 28, 141);
+  border-bottom: 2px solid rgb(54, 28, 141);
+}
+.about {
+  color: thistle;
+  font-size: 4rem;
+  font-weight: 900;
+  text-align: center;
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/* CARD  */
+.card {
+  margin-top: 2.5rem;
+  padding: 2rem 3rem;
+  border-radius: 1rem;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-25px);
+  box-shadow: 5px 12px 16px rgba(82, 42, 212, 0.8) !important;
+  cursor: pointer;
+}
+.card-title {
+  font-size: 1.7rem;
+  padding-top: 1rem; 
+}
+.btn-card {
+  background-color: rgb(8, 8, 107);
+  color: #fff;
+  font-size: 1rem;
+  margin-top: .8rem;
+  padding: .8rem 3rem;
+  border-radius: 1rem;
+  border: none;
+}
+.btn-card:hover {
+  cursor: pointer;
+  background-color: rgb(105, 105, 208);
+}
+
+/* login  */
+.login-linear {
+  background: linear-gradient(to bottom, #1a5182 , white);
+}
+
+/* cart  */
+.cart-icon .cart-count{
+  font-size: .8rem;
+  top:0;
+  left:100%;
+  transform: translate(-50%,-50%);
+}
+.fav-count{
+  font-size: .5rem;
+  top:0;
+  left:60%;
+  transform: translate(-50%,-50%);
+}
+.fav CiHeart{
+  transition: all .3s ease-in-out;
+}
+.fav CiHeart:hover{
+  background-color: red;
+}

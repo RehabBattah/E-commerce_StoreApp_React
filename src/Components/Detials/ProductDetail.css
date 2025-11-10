@@ -1,0 +1,35 @@
+body{
+    background: #ffff;
+}
+.container{
+    max-width: 1200px;
+}
+.productDetails{
+  background-color:  rgb(255, 255, 255);
+  border-radius: 30px;
+  padding: 40px 0 20px;
+}
+.productImg{
+    width: 30rem;
+    height: 35rem;
+    text-align: start;
+    background-color: #ffff;
+    }
+
+.title{
+    font-weight: 700;
+}
+.price{
+    color: teal;
+    font-weight: 600;
+}
+.category{
+    color: rgb(89, 89, 89);
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+.description{
+    color: gray;
+    line-height: 2;
+    font-size: 1rem;
+}
